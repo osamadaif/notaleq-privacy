@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notaleq — Privacy Policy / سياسة الخصوصية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Manrope:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --accent:#0E7A6B;
+    --accent-soft:#0E7A6B14;
+    --ink:#1a2320;
+    --ink-soft:#4a5650;
+    --line:#e4e9e7;
+    --bg:#f7f9f8;
+    --card:#ffffff;
+    --ph:#fff3c4;
+    --ph-border:#e8c84d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Manrope',system-ui,sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    padding:0 18px 80px;
+  }
+  body[dir="rtl"]{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+
+  .topbar{
+    position:sticky;top:0;z-index:10;
+    background:rgba(247,249,248,.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    margin:0 -18px 40px;padding:14px 18px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600}
+  .brand .dot{
+    width:28px;height:28px;border-radius:8px;
+    background:var(--accent);color:#fff;
+    display:grid;place-items:center;font-weight:600;font-size:15px;
+    box-shadow:0 4px 12px var(--accent-soft);
+  }
+  .brand .name{font-size:16px;letter-spacing:.2px}
+  body[dir="rtl"] .brand .name{font-family:'IBM Plex Sans Arabic',sans-serif}
+
+  .toggle{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+  .toggle button{
+    border:0;background:transparent;cursor:pointer;
+    padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--ink-soft);
+    font-family:inherit;transition:.18s;
+  }
+  .toggle button.active{background:var(--accent);color:#fff}
+
+  main{max-width:720px;margin:0 auto}
+  .accent-rule{height:3px;width:54px;background:var(--accent);border-radius:3px;margin-bottom:22px}
+  h1{
+    font-family:'Spectral',Georgia,serif;font-weight:600;
+    font-size:clamp(28px,6vw,40px);line-height:1.15;letter-spacing:-.01em;margin-bottom:8px;
+  }
+  body[dir="rtl"] h1{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:600;letter-spacing:0}
+  .updated{color:var(--ink-soft);font-size:14px;margin-bottom:30px}
+  .lede{
+    font-size:18px;color:var(--ink-soft);
+    border-inline-start:3px solid var(--accent);
+    padding-inline-start:16px;margin-bottom:36px;
+  }
+  section{margin-bottom:30px}
+  h2{
+    font-family:'Spectral',Georgia,serif;font-weight:600;
+    font-size:20px;margin-bottom:8px;color:var(--ink);
+    display:flex;align-items:baseline;gap:10px;
+  }
+  body[dir="rtl"] h2{font-family:'IBM Plex Sans Arabic',sans-serif}
+  h2 .num{color:var(--accent);font-size:15px;font-weight:600;font-family:'Manrope',sans-serif}
+  body[dir="rtl"] h2 .num{font-family:'IBM Plex Sans Arabic',sans-serif}
+  p{color:var(--ink-soft);font-size:16px}
+  p + p{margin-top:10px}
+  .ph{background:var(--ph);border:1px dashed var(--ph-border);border-radius:5px;padding:0 6px;color:#7a5c00;font-weight:600;font-size:.92em}
+
+  .lang-en{display:block}
+  .lang-ar{display:none}
+  body[dir="rtl"] .lang-en{display:none}
+  body[dir="rtl"] .lang-ar{display:block}
+
+  footer{max-width:720px;margin:50px auto 0;padding-top:24px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:14px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  @media (prefers-color-scheme:dark){
+    :root{
+      --accent:#21A78F;--accent-soft:#21A78F22;
+      --ink:#e8efec;--ink-soft:#9fb0aa;--line:#283330;
+      --bg:#10110f;--card:#1a1c1a;--ph:#3a3410;--ph-border:#7a6c1a;
+    }
+    .ph{color:#f0d77a}
+  }
+</style>
+</head>
+<body dir="ltr">
+
+  <div class="topbar">
+    <div class="brand">
+      <div class="dot">N</div>
+      <span class="name lang-en">Notaleq</span>
+      <span class="name lang-ar">نوتاليك</span>
+    </div>
+    <div class="toggle" role="group" aria-label="Language">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-ar" onclick="setLang('ar')">العربية</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= ENGLISH ================= -->
+    <div class="lang-en">
+      <div class="accent-rule"></div>
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: <span class="ph">21/06/2026</span></div>
+      <p class="lede">This Privacy Policy describes how Notaleq (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles your information. Notaleq is developed by <span class="ph">Osama Daif</span>. Your privacy matters — Notaleq is designed to work entirely on your device.</p>
+
+      <section>
+        <h2><span class="num">1</span> Information We Collect</h2>
+        <p>Notaleq does not collect, transmit, or store any personal data on external servers. We do not require you to create an account or sign in. We do not ask for your name, email address, phone number, location, or any other personal information.</p>
+        <p>All content you create in the app — including your calculations, line comments, saved sheets, and settings — is stored locally on your device only.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span> How Your Data Is Stored</h2>
+        <p>All app data is saved in local storage on your device (a local database and app settings). This data never leaves your device and is not sent to us or to any third party. We have no access to it.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span> Internet Access</h2>
+        <p>The current version of Notaleq does not require an internet connection and does not transmit any data over the internet.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span> Data Sharing</h2>
+        <p>We do not share, sell, or disclose any data, because we do not collect any. No data is shared with third parties.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span> Third-Party Services</h2>
+        <p>The current version of Notaleq does not use any third-party analytics, advertising, or tracking services.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span> Children&rsquo;s Privacy</h2>
+        <p>Notaleq is not directed at children under the age of 13, and we do not knowingly collect any personal information from children.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span> Data Security and Your Control</h2>
+        <p>Because all data stays on your device, you remain in full control of it. You can delete your saved calculations within the app at any time. Uninstalling the app removes all of its locally stored data from your device.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span> Permissions</h2>
+        <p>Notaleq may use your device&rsquo;s vibration feature to provide haptic feedback while typing. This does not involve collecting any personal data.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">9</span> Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated &ldquo;Last updated&rdquo; date.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">10</span> Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, you can contact us at: <span class="ph">osama.daif.dev@gmail.com</span></p>
+      </section>
+    </div>
+
+    <!-- ================= ARABIC ================= -->
+    <div class="lang-ar">
+      <div class="accent-rule"></div>
+      <h1>سياسة الخصوصية</h1>
+      <div class="updated">آخر تحديث: <span class="ph">21/06/2026</span></div>
+      <p class="lede">توضّح سياسة الخصوصية هذه كيفية تعامل تطبيق نوتاليك (&laquo;التطبيق&raquo;، &laquo;نحن&raquo;) مع معلوماتك. تم تطوير تطبيق نوتاليك بواسطة <span class="ph">اسامه ضيف</span>. خصوصيتك تهمّنا — فقد صُمّم تطبيق نوتاليك ليعمل بالكامل على جهازك.</p>
+
+      <section>
+        <h2><span class="num">١</span> المعلومات التي نجمعها</h2>
+        <p>لا يجمع تطبيق نوتاليك أو ينقل أو يخزّن أي بيانات شخصية على خوادم خارجية. لا نطلب منك إنشاء حساب أو تسجيل الدخول، ولا نطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو موقعك أو أي معلومات شخصية أخرى.</p>
+        <p>جميع المحتويات التي تنشئها داخل التطبيق — بما في ذلك العمليات الحسابية، والتعليقات على الأسطر، والصفحات المحفوظة، والإعدادات — تُخزَّن محليًا على جهازك فقط.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٢</span> كيفية تخزين بياناتك</h2>
+        <p>تُحفظ جميع بيانات التطبيق في وحدة التخزين المحلية على جهازك (قاعدة بيانات محلية وإعدادات التطبيق). هذه البيانات لا تغادر جهازك ولا تُرسَل إلينا أو إلى أي طرف ثالث، وليس لدينا أي وصول إليها.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٣</span> الاتصال بالإنترنت</h2>
+        <p>لا يتطلب الإصدار الحالي من تطبيق نوتاليك اتصالاً بالإنترنت، ولا يقوم بنقل أي بيانات عبر الإنترنت.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٤</span> مشاركة البيانات</h2>
+        <p>نحن لا نشارك أو نبيع أو نفصح عن أي بيانات، لأننا أساسًا لا نجمع أي بيانات. ولا تتم مشاركة أي بيانات مع أطراف ثالثة.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٥</span> خدمات الأطراف الثالثة</h2>
+        <p>لا يستخدم الإصدار الحالي من تطبيق نوتاليك أي خدمات تحليلات أو إعلانات أو تتبّع تابعة لأطراف ثالثة.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٦</span> خصوصية الأطفال</h2>
+        <p>تطبيق نوتاليك غير موجَّه للأطفال دون سن 13 عامًا، ونحن لا نجمع عن قصد أي معلومات شخصية من الأطفال.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٧</span> أمان البيانات وتحكّمك بها</h2>
+        <p>بما أن جميع البيانات تبقى على جهازك، فإنك تحتفظ بالتحكم الكامل بها. يمكنك حذف عملياتك الحسابية المحفوظة من داخل التطبيق في أي وقت، كما أن إلغاء تثبيت التطبيق يؤدي إلى إزالة جميع بياناته المخزّنة محليًا من جهازك.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٨</span> الأذونات</h2>
+        <p>قد يستخدم تطبيق نوتاليك خاصية الاهتزاز في جهازك لتوفير استجابة لمسية أثناء الكتابة، ولا يتضمن ذلك جمع أي بيانات شخصية.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">٩</span> التغييرات على سياسة الخصوصية</h2>
+        <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر، وسيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ &laquo;آخر تحديث&raquo;.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">١٠</span> التواصل معنا</h2>
+        <p>إذا كان لديك أي استفسارات بخصوص سياسة الخصوصية هذه، يمكنك التواصل معنا عبر: <span class="ph">osama.daif.dev@gmail.com</span></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <span class="lang-en">&copy; <span id="yr-en"></span> Notaleq. All rights reserved.</span>
+    <span class="lang-ar">&copy; <span id="yr-ar"></span> نوتاليك. جميع الحقوق محفوظة.</span>
+  </footer>
+
+<script>
+  function setLang(l){
+    document.body.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    document.documentElement.lang = l;
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+    document.getElementById('btn-ar').classList.toggle('active', l === 'ar');
+  }
+  var y = new Date().getFullYear();
+  document.getElementById('yr-en').textContent = y;
+  document.getElementById('yr-ar').textContent = y;
+</script>
+</body>
+</html>
